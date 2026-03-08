@@ -57,7 +57,7 @@ jobs:
           go build -v -tags "${{ matrix.gotags }}" -ldflags "-s -w" -o rclone${{ matrix.ext }}
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: rclone-${{ matrix.goos }}-${{ matrix.goarch }}
           path: rclone${{ matrix.ext }}
